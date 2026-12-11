@@ -27,4 +27,4 @@ De momento, para ver la página web tienes dos opciones:
 * [ ] Añadir estilos CSS para que se vea más bonita.
 
 ---
-*Creado con por Jesica - 2026*
+*Creado con por Jesica Gianotti - 2026*
